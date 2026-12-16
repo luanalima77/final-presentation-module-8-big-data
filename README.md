@@ -18,7 +18,8 @@ Group 02's final presentation for Module 8 at Inteli. The project turns the Army
 | Final architecture | From the partner's package to the screen |
 | Proposed price | R$129.1K to build; an optional R$27.3K for 12 months of maintenance (208 hours, 4 h a week, on the Army’s servers) |
 | Five business drivers | How the ten business questions are grouped |
-| Demo: national, regional and local views | Answers to questions BQ-01 to BQ-10 in the DataApp |
+| Demo: what every level gets | Amount paid and change, health coverage (BQ-04), commitment to payment (BQ-07), source of each number |
+| Demo: national, regional and local views | What is specific to each level: the other eight business questions |
 | Module journey | What was delivered in each of the five sprints |
 | Team | Group members |
 
@@ -38,6 +39,15 @@ Orchestration: Prefect
 The Central Bank's price indices are downloaded by a script, outside the pipeline run. Amounts are shown in reais of December 2025 (IPCA).
 
 ## Business questions answered in the demo
+
+| Demo part | Who | What it decides | Questions |
+| --- | --- | --- | --- |
+| 1. What every level gets | Everyone | | BQ-04, BQ-07 |
+| 2. National view | National planner | Reallocate between regions, follow payment delays | BQ-05, BQ-06 |
+| 3. Regional view | Regional manager | Adjust resources, choose which unit to ask | BQ-01, BQ-02, BQ-10 |
+| 4. Local view | Hospital administrator | Control the unit's own execution | BQ-08, BQ-03, BQ-09 |
+
+By business driver:
 
 | Driver | Questions |
 | --- | --- |
