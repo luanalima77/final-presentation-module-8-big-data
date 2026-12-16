@@ -15,7 +15,6 @@ Group 02's final presentation for Module 8 at Inteli. The project turns the Army
 | Our solution | One repeatable path from the raw files to the manager's screen |
 | Why now | Digital transformation: from manual reports to automated data, new data every month, growth from 2 to 12 Military Regions |
 | Impact | Estimate of about R$572K a year in staff time in the pilot (assumes 15 hours a month per unit, not yet validated) |
-| As-is and to-be | How the work is done today and how it works with the pipeline |
 | Final architecture | From the partner's package to the screen |
 | Proposed price | R$129.1K to build; an optional R$27.3K for 12 months of maintenance (208 hours, 4 h a week, on the Army’s servers) |
 | Five business drivers | How the ten business questions are grouped |
